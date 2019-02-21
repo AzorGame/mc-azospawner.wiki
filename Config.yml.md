@@ -65,7 +65,7 @@ Just one important tipp: The end of your prefix should look like this: ` &r`. Th
 ## Messages - Crafting
 **General path:** `crafting.message.*`. Replace the `*` with the specific path for the message below:  
 ### Specific Messages  
-* **Path:** `noPermission`  
+* **Path:** `noPermission` (v1.0.1)  
 **Description:** Shown when the player tries to craft a item from AzoSpawner without having enought permissions.  
 **Default:** `&7You do not have enought permissions to craft &b%item%&7.`  
 **Placeholder:**  
