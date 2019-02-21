@@ -1,8 +1,9 @@
 # AzoSpawner - Wiki
 Here you can find usefull information about using this plugin on your own minecraft spigot server.
 
-* [About AzoSpawner](https://github.com/Azorimor/mc-azospawner/wiki/About-AzoSpawner)
-* [Installation](https://github.com/Azorimor/mc-azospawner/wiki/Installation)
-* [Permissions](https://github.com/Azorimor/mc-azospawner/wiki/Permissions)
-* [Commands](https://github.com/Azorimor/mc-azospawner/wiki/Commands)
-* [Sample Configurations](https://github.com/Azorimor/mc-azospawner/wiki/Sample-Configurations)
+## Upcoming features
+[] Full customization of the spawner mining tool (spawner_pickaxe)
+[] Many administrative functions (like controlling the poperty of spawners)
+[] More customization in the plugin behaviour (for example how the spawners are mined)
+[] More user friendly generated spawner names (maybe also customizable)
+[] ...
