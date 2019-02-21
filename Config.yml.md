@@ -8,7 +8,7 @@ Instead of using `§b` you need to use `&b`. Just replace this character.
 **Path:** `prefix`  
 You can change the whole plugin prefix, which is used by every message, which is sent by AzoSpawner.  
 Just one important tipp: The end of your prefix should look like this: ` &r`. There should be one space and a `&r` code, so your colorcodes get resetted for the other messages.
-## Messages
+## Messages - Commands
 **General path:** `command.message.*`. Replace the `*` with the specific path for the message below:  
 ### Specific Messages  
 * **Path:** `playerOffline`  
@@ -62,6 +62,16 @@ Just one important tipp: The end of your prefix should look like this: ` &r`. Th
 **Default:** `&7The player &b%target%&7 recived the &bSpawner Pickaxe&7.`  
 **Placeholder:**  
   * `%target%`: The displayname of the targeted player.  
+## Messages - Crafting
+**General path:** `crafting.message.*`. Replace the `*` with the specific path for the message below:  
+### Specific Messages  
+* **Path:** `noPermission`  
+**Description:** Shown when the player tries to craft a item from AzoSpawner without having enought permissions.  
+**Default:** `&7You do not have enought permissions to craft &b%item%&7.`  
+**Placeholder:**  
+  * `%item%`: Displayname of the item.  
+So please keep in mind if your item has color codes, this will overwrite those color codes, which you specified in this message. 
+
 ## Items
 ### Crafting
 **AzoSpawner** uses a custom crafting recipe for the **spawner pickaxe**. You can change almost everything in this version. But in the future you will be able to customize the item even more.  
@@ -88,6 +98,18 @@ crafting:
 ```
 ### Displayname of the item
 You can change the name of an item at the following path: `crafting.[itemname].itemName`
+### Item Material (v1.0.1)
+You can change the Item Material.  
+You can set it to any material you like, there is just one condition, which must be true. The Material must be something, which can take damage (loses durabillity), for example pickaxes, shovels, ... .  
+The path is: `crafting.[itemname].itemMaterial`.  
+You can see a list of materials [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Keep in mind, that only a few of them are usable for you.    
+If you misspelled a material or the material does not exists or the item does not have any durabillity, there will be some errors and the plugin will not work properly.
+### Durability (v1.0.1)
+You can not set the durability directly by a value. But you can set the damage taken by this item.  
+So you can set the value of `crafting.[itemname].damage` to a specific value. Just keep in mind, that the value is not greater than the actuall durabillity of the item material, you can also choose.  
+**Tipp:** You can use the shortcut `F3` + `h` in minecraft to enable advanced tooltips. If you hover over your items in your inventory you can see a **durability** information now. Do not set the value of the damage greater than this value.  
+If you want to **disable** the damage, just set the value to `0`.  
+If you want to make the item **unbreakable** just set the value to `-1`.
 ### Lore of the item
 You can change the lore of an item at the following path: `crafting.[itemname].itemLore`  
 It is **important** that you use a list here. Do not just use a single line next to the path.  
