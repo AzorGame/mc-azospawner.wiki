@@ -9,10 +9,127 @@ Instead of using `§b` you need to use `&b`. Just replace this character.
 You can change the whole plugin prefix, which is used by every message, which is sent by AzoSpawner.  
 Just one important tipp: The end of your prefix should look like this: ` &r`. There should be one space and a `&r` code, so your colorcodes get resetted for the other messages.
 ## Messages
-**General path:** `command.message.*`.
-### Specific Messages
-* **Path:** `noPlayer`  
+**General path:** `command.message.*`. Replace the `*` with the specific path for the message below:  
+### Specific Messages  
+* **Path:** `playerOffline`  
 **Description:** Shown when the player, who is needed for a command to be executed, is offline.  
+**Default:** `&7The player &b%player% &7is offline.`  
 **Placeholder:**  
-`%player%`-> Playername of the offline player.
-* **Path:** `noPermission` 
+  * `%player%`: Playername of the offline player. 
+ 
+* **Path:** `noPlayer`  
+**Description:** Shown in the console, when a player is required for a command.  
+**Default:** `Only players can perform this command.`  
+
+* **Path:** `noPermission`  
+**Description:** Shown to the player, if does not have enought permissions to execute this command.  
+**Default:** `&7You don't have enought permissions for the command &b/%command%&7.`  
+**Placeholder:**  
+  * `%command%`: Name of the used command.  
+
+* **Path:** `wrongCommandUsage`  
+**Description:** Shown to the player, if he used a wrong command syntax.  
+**Default:** `&7You used the command &b/%command% &7the wrong way. Just try something similar to &b/%usage%&7.`  
+**Placeholder:**  
+  * `%command%`: Name of the used command.  
+  * `%usage%`: The syntax of the command.  
+
+* **Path:** `noNumber`  
+**Description:** Shown to the player, if he did not use a number as command argument, when required.  
+**Default:** `&7Please enter a valid number instead of &b%wrongArgument%&7.`  
+**Placeholder:**  
+  * `%wrongArgument%`: The argument, which needs to be a valid number.  
+
+* **Path:** `giveSpawner`  
+**Description:** Shown to the player, if successfully recieved a spawner by using the command `/givespawner`.  
+**Default:** `&7You recived &b%amount% &7spawner(s), which spawns &b%type%&7.`  
+**Placeholder:**  
+  * `%amount%`: The amount of given spawners.  
+  * `%type%`: The type of the mobs which spawns near the spawner.  
+
+* **Path:** `noEntityType`  
+**Description:** Shown to the player, if he did not use a valid entity name as command argument.  
+**Default:** `&7Please enter a valid entitytype instead of &b%wrongType%&7.`  
+**Placeholder:**  
+  * `%wrongType%`: The value of the invalid argument.  
+
+* **Path:** `givePickaxe`  
+**Description:** Shown to the player, if he successfully recived the spawner_pickaxe.  
+**Default:** `&7You recived the &bSpawner Pickaxe&7.`  
+
+* **Path:** `givePickaxeOther`  
+**Description:** Shown to the player, if another player recived the spawner_pickaxe.  
+**Default:** `&7The player &b%target%&7 recived the &bSpawner Pickaxe&7.`  
+**Placeholder:**  
+  * `%target%`: The displayname of the targeted player.  
+## Items
+### Crafting
+**AzoSpawner** uses a custom crafting recipe for the **spawner pickaxe**. You can change almost everything in this version. But in the future you will be able to customize the item even more.  
+All recipes are saved in the `config.yml` file at the following path: `crafting.[itemname].recipe.*`  
+__You can change the whole recipe!__   
+There are 3 paths, where you can set the **rows** of the crafting recipe.  
+* `firstrow`: NNN
+* `secondrow`: _O_
+* `thirdrow`: _O_
+Do __not use__ more than __3__ letters each row. Use __exacly__ 3 letters each row. If you do not want an item at a specific position use a `_`. Like in the default configuration shown above. You can use any letter like `a,b,c...z, A,B,C...Z, ...` But keep in mind, that this whole system is case __sensitive__.  
+In order to work like you wish, you need to asign those letters you have choosen in this three rows to a minecraft item material. You can find all available values on the [Spigot Documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).  
+You can asign those values in the next lines of the `config.yml` file. Just use the specific paths. You need to make your own path for each letter you used. The path must look similar to this: `crafting.[itemname].recipe.values.*`. You need to replace the `*` value with your actuall letter. So for example `crafting.[itemname].recipe.values.N`.  
+In the example of the __Spawner Pickaxe__ above, our `config.yml` should look like this for the recipe:  
+```yaml
+crafting:
+  pickaxe:
+    recipe:
+      firstrow: NNN
+      secondrow: _O_
+      thirdrow: _O_
+      values:
+        N: NETHER_STAR
+        O: OBSIDIAN
+```
+### Displayname of the item
+You can change the name of an item at the following path: `crafting.[itemname].itemName`
+### Lore of the item
+You can change the lore of an item at the following path: `crafting.[itemname].itemLore`  
+It is **important** that you use a list here. Do not just use a single line next to the path.  
+For example **do not** use this:  
+```yaml
+crafting:
+  pickaxe:
+    itemLore: '&bGreat item'
+```
+It should look something like this:  
+```yaml
+crafting:
+  pickaxe:
+    itemLore: 
+    - One line
+    - '&6Another line'
+    - '&6Let s keep going'
+    - '&7Maybe we should end here'
+```
+If you don't want a lore, you can simple set the `itemLore` to `[]`.  
+```yaml
+crafting:
+  pickaxe:
+    itemLore: []
+```
+### Items by AzoSpawner
+* __Spawner Pickaxe__  
+__Description:__ This item is used to mine the spawners. The spawners won't be destroyed after mining them. They will drop like normal items.  
+__Default Configuration:__
+```yaml
+  pickaxe:
+    itemName: '&cSpawnerPick'
+    itemLore:
+    - '&7----------'
+    - '&6You can destroy Spawners'
+    - '&6by using this pickaxe.'
+    - '&7----------'
+    recipe:
+      firstrow: NNN
+      secondrow: _O_
+      thirdrow: _O_
+      values:
+        N: NETHER_STAR
+        O: OBSIDIAN
+```
