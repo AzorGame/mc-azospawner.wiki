@@ -17,13 +17,17 @@ command:
     givePickaxe: '&7You recived the &bSpawner Pickaxe&7.'
     givePickaxeOther: '&7The player &b%target%&7 recived the &bSpawner Pickaxe&7.'
 crafting:
+  message:
+    noPermission: '&7You do not have enought permissions to craft &b%item%&7.'
   pickaxe:
-    itemName: SpawnerPick
+    itemName: '&cSpawnerPick'
+    itemMaterial: GOLDEN_PICKAXE
     itemLore:
-    - '&7--------------------'
+    - '&7&m                         '
     - '&6You can destroy Spawners'
     - '&6by using this pickaxe.'
-    - '&7--------------------'
+    - '&7&m                         '
+    damage: 30
     recipe:
       firstrow: NNN
       secondrow: _O_
@@ -48,14 +52,18 @@ command:
     givePickaxe: '&7Du hast die &bSpawner Pickaxe&7 erhalten.'
     givePickaxeOther: '&7Der Spieler &b%target%&7 hat die &bSpawner Pickaxe&7 erhalten.'
 crafting:
+  message:
+    noPermission: '&7Du hast nicht genügend Rechte, um &b%item%&7 herstellen zu können.'
   pickaxe:
     itemName: SpawnerPick
+    itemMaterial: GOLDEN_PICKAXE
     itemLore:
-    - '&7&m-------------------------'
+    - '&7&m                         '
     - '&6Du kannst Spawner abbauen,'
     - '&6ohne sie zu zerstören,'
     - '&6wenn du diese Spitzhacke verwendest.'
-    - '&7&m-------------------------'
+    - '&7&m                         '
+    damage: 30
     recipe:
       firstrow: NNN
       secondrow: _O_
