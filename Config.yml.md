@@ -78,7 +78,7 @@ So please keep in mind if your item has color codes, this will overwrite those c
 All recipes are saved in the `config.yml` file at the following path: `crafting.[itemname].recipe.*`  
 __You can change the whole recipe!__   
 There are 3 paths, where you can set the **rows** of the crafting recipe.  
-* `firstrow`: NNN
+* `firstrow`: `NNN`
 * `secondrow`: `_O_`
 * `thirdrow`: `_O_`
 Do __not use__ more than __3__ letters each row. Use __exacly__ 3 letters each row. If you do not want an item at a specific position use a `_`. Like in the default configuration shown above. You can use any letter like `a,b,c...z, A,B,C...Z, ...` But keep in mind, that this whole system is case __sensitive__.  
