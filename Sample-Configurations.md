@@ -33,3 +33,35 @@ crafting:
         O: OBSIDIAN
 
 ```
+## German version of Default
+```yaml
+prefix: '&7[&cAzo&bSpawner&7] &r'
+command:
+  message:
+    noPlayer: Nur Spieler können diesen Befehl ausführen.
+    noPermission: '&7Du hast nicht genügend Rechte für den Befehl &b/%command%&7.'
+    wrongCommandUsage: '&7Du hast den Befehl &b/%command% &7falsch verwendet. Versuche &b/%usage%&7.'
+    noNumber: '&7Bitte gib anstatt &b%wrongArgument%&7 eine gültige Zahl ein.'
+    giveSpawner: '&7Du hast &b%amount% &7Spawner erhalten, der &b%type%&7 erscheinen lässt.'
+    noEntityType: '&7Bitte gib einen gültigen EntityTyp anstelle von &b%wrongType%&7 an.'
+    playerOffline: '&7Der Spieler &b%player% &7ist nicht mehr online.'
+    givePickaxe: '&7Du hast die &bSpawner Pickaxe&7 erhalten.'
+    givePickaxeOther: '&7Der Spieler &b%target%&7 hat die &bSpawner Pickaxe&7 erhalten.'
+crafting:
+  pickaxe:
+    itemName: SpawnerPick
+    itemLore:
+    - '&7&m-------------------------'
+    - '&6Du kannst Spawner abbauen,'
+    - '&6ohne sie zu zerstören,'
+    - '&6wenn du diese Spitzhacke verwendest.'
+    - '&7&m-------------------------'
+    recipe:
+      firstrow: NNN
+      secondrow: _O_
+      thirdrow: _O_
+      values:
+        N: NETHER_STAR
+        O: OBSIDIAN
+
+```
