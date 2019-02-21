@@ -1,5 +1,6 @@
 # Sample Configurations
-Here is a collection of sample configurations made by different users of the plugin.
+Here is a collection of sample configurations made by different users of the plugin.  
+If you want to know exaclty, how this file works, go to this wiki page about the [config.yml](https://github.com/Azorimor/mc-azospawner/wiki/Config.yml) file.
 ## Default (auto generated)  
 ```yaml
 prefix: '&7[&cAzo&bSpawner&7] &r'
