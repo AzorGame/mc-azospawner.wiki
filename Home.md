@@ -6,7 +6,7 @@ Here you can find usefull information about using this plugin on your own minecr
 * You can change a spawnertype by simly right-clicking the spawner with a spawn-egg in your hand (native minecraft mechanic)
 * You can mine spawners without destroying them
 * You can directly get specific spawners by using the **/givespawner** command.
-* You can directly get the special item by using the ""/givepickaxe** command.
+* You can directly get the special item by using the **/givepickaxe** command.
 
 ## Upcoming features
 * Full customization of the spawner mining tool (spawner_pickaxe)
