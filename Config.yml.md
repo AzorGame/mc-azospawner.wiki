@@ -69,8 +69,8 @@ All recipes are saved in the `config.yml` file at the following path: `crafting.
 __You can change the whole recipe!__   
 There are 3 paths, where you can set the **rows** of the crafting recipe.  
 * `firstrow`: NNN
-* `secondrow`: _O_
-* `thirdrow`: _O_
+* `secondrow`: `_O_`
+* `thirdrow`: `_O_`
 Do __not use__ more than __3__ letters each row. Use __exacly__ 3 letters each row. If you do not want an item at a specific position use a `_`. Like in the default configuration shown above. You can use any letter like `a,b,c...z, A,B,C...Z, ...` But keep in mind, that this whole system is case __sensitive__.  
 In order to work like you wish, you need to asign those letters you have choosen in this three rows to a minecraft item material. You can find all available values on the [Spigot Documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).  
 You can asign those values in the next lines of the `config.yml` file. Just use the specific paths. You need to make your own path for each letter you used. The path must look similar to this: `crafting.[itemname].recipe.values.*`. You need to replace the `*` value with your actuall letter. So for example `crafting.[itemname].recipe.values.N`.  
@@ -80,8 +80,8 @@ crafting:
   pickaxe:
     recipe:
       firstrow: NNN
-      secondrow: `_O_`
-      thirdrow: `_O_`
+      secondrow: _O_
+      thirdrow: _O_
       values:
         N: NETHER_STAR
         O: OBSIDIAN
