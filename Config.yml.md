@@ -80,8 +80,8 @@ crafting:
   pickaxe:
     recipe:
       firstrow: NNN
-      secondrow: _O_
-      thirdrow: _O_
+      secondrow: `_O_`
+      thirdrow: `_O_`
       values:
         N: NETHER_STAR
         O: OBSIDIAN
