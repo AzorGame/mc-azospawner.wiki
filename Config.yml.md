@@ -142,11 +142,13 @@ __Default Configuration:__
 ```yaml
   pickaxe:
     itemName: '&cSpawnerPick'
+    itemMaterial: GOLDEN_PICKAXE
     itemLore:
-    - '&7----------'
+    - '&7&m                         '
     - '&6You can destroy Spawners'
     - '&6by using this pickaxe.'
-    - '&7----------'
+    - '&7&m                         '
+    damage: 30
     recipe:
       firstrow: NNN
       secondrow: _O_
