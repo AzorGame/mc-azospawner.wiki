@@ -51,7 +51,7 @@ You can change the item of the Spawner. Currently you can only change the color 
   * `%amount%`: The amount of given spawners.  
   * `%type%`: The type of the mobs which spawns near the spawner.  
 
-* **Path:** `giveSpawnerOther`  
+* **Path:** `giveSpawnerOther` (v1.0.2)  
 **Description:** Shown to the player, if another player successfully recieved a spawner by using the command `/givespawner type amount player`.  
 **Default:** `&7You gave &b%target%&7 &b%amount% &b%type% &7spawner(s).`  
 **Placeholder:**  
