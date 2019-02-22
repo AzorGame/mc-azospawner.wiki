@@ -8,6 +8,10 @@ Instead of using `§b` you need to use `&b`. Just replace this character.
 **Path:** `prefix`  
 You can change the whole plugin prefix, which is used by every message, which is sent by AzoSpawner.  
 Just one important tipp: The end of your prefix should look like this: ` &r`. There should be one space and a `&r` code, so your colorcodes get resetted for the other messages.
+
+## Spawner
+You can change the item of the Spawner. Currently you can only change the color of the spawner type. You can change the color at the path `spawner.color`. The default value is `&3`.
+
 ## Messages - Commands
 **General path:** `command.message.*`. Replace the `*` with the specific path for the message below:  
 ### Specific Messages  
@@ -46,6 +50,14 @@ Just one important tipp: The end of your prefix should look like this: ` &r`. Th
 **Placeholder:**  
   * `%amount%`: The amount of given spawners.  
   * `%type%`: The type of the mobs which spawns near the spawner.  
+
+* **Path:** `giveSpawnerOther`  
+**Description:** Shown to the player, if another player successfully recieved a spawner by using the command `/givespawner type amount player`.  
+**Default:** `&7You gave &b%target%&7 &b%amount% &b%type% &7spawner(s).`  
+**Placeholder:**  
+  * `%amount%`: The amount of given spawners.  
+  * `%type%`: The type of the mobs which spawns near the spawner.    
+  * `%target%`: The player who recieves the spawner(s).  
 
 * **Path:** `noEntityType`  
 **Description:** Shown to the player, if he did not use a valid entity name as command argument.  
