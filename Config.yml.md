@@ -10,7 +10,35 @@ You can change the whole plugin prefix, which is used by every message, which is
 Just one important tipp: The end of your prefix should look like this: ` &r`. There should be one space and a `&r` code, so your colorcodes get resetted for the other messages.
 
 ## Spawner
-You can change the item of the Spawner. Currently you can only change the color of the spawner type. You can change the color at the path `spawner.color`. The default value is `&3`.
+You can change the item of the Spawner. Currently you can only change the color of the spawner type. You can change the color at the path `spawner.color`. The default value is `&3`.   
+
+### Spawner GUI
+The **general path to this settings is** `spawner.gui.*`. You can change the GUI, which appears after right-clicking a spawner. All following settings can be found at this path.  
+* **Title of the GUI**  
+**Path:** `name`  
+**Default value:** `&eSpawner&cGUI`  
+
+* **Displayname of the Spawneggs**  
+**Path:** `item.egg.name`  
+**Default value:** `&e%type%`
+**Placeholders:** `%type%` : The Type of the spawnable Mob, which the player can choose.  
+
+* **Lore of the Spawneggs**  
+**Path:** `item.egg.meta`  
+**Default value:**  
+```yaml
+        meta:
+        - '&3Change the spawning mob'
+        - '&3of this spawner.'
+```  
+
+## Messages - Spawnerinteraction  
+* **Path:** `spawner.message.changeSpawner`  
+**Description:** Shown to a player, after he changed the type of a spawner.  
+**Default:** `&7You successfully changed the spawnertype from &b%oldType% &7to &b%newType%&7.`  
+**Placeholder:**  
+  * `%oldType%`: Previous mob spawned by the spawner.   
+  * `%newType%`: New mob spawned by the spawner. 
 
 ## Messages - Commands
 **General path:** `command.message.*`. Replace the `*` with the specific path for the message below:  
@@ -73,7 +101,21 @@ You can change the item of the Spawner. Currently you can only change the color 
 **Description:** Shown to the player, if another player recived the spawner_pickaxe.  
 **Default:** `&7The player &b%target%&7 recived the &bSpawner Pickaxe&7.`  
 **Placeholder:**  
-  * `%target%`: The displayname of the targeted player.  
+  * `%target%`: The displayname of the targeted player.    
+
+* **Path:** `killMobs` (v1.0.3)  
+**Description:** Shown to the commandsender, after the execution of the command `killmobs`.  
+**Default:** `&b%amount%&7 Mobs have been killed in the world &b%world%&7.`  
+**Placeholder:**  
+  * `%amount%`: The amount of the killed entities.
+  * `%world%`: The targeted world of the command.    
+
+* **Path:** `noWorld` (v1.0.3)  
+**Description:** Shown to the commandsender, after the execution of the command `killmobs`.  
+**Default:** `&7The world &b%world%&7 is no loaded world. Make sure the name is valid.`  
+**Placeholder:**  
+  * `%world%`: The world, which could not be found by the server.
+
 ## Messages - Crafting
 **General path:** `crafting.message.*`. Replace the `*` with the specific path for the message below:  
 ### Specific Messages  
