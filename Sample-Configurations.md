@@ -5,7 +5,18 @@ If you want to know exaclty, how this file works, go to this wiki page about the
 ```yaml
 prefix: '&7[&cAzo&bSpawner&7] &r'
 spawner:
-  color: '&3'
+  color: '&e'
+  gui:
+    name: '&eSpawner&cGUI'
+    item:
+      egg:
+        name: '&e%type%'
+        meta:
+        - '&3Change the spawning mob'
+        - '&3of this spawner.'
+  message:
+    changeSpawner: '&7You successfully changed the spawnertype from &b%oldType% &7to
+      &b%newType%&7.'
 command:
   message:
     noPlayer: Only players can perform this command.
@@ -19,6 +30,8 @@ command:
     playerOffline: '&7The player &b%player% &7is offline.'
     givePickaxe: '&7You recived the &bSpawner Pickaxe&7.'
     givePickaxeOther: '&7The player &b%target%&7 recived the &bSpawner Pickaxe&7.'
+    killMobs: '&b%amount%&7 Mobs have been killed in the world &b%world%&7.'
+    noWorld: '&7The world &b%world%&7 is no loaded world. Make sure the name is valid.'
 crafting:
   message:
     noPermission: '&7Du hast nicht genügend Rechte, um &b%item%&7 herstellen zu können.'
@@ -45,6 +58,16 @@ crafting:
 prefix: '&7[&cAzo&bSpawner&7] &r'
 spawner:
   color: '&3'
+  gui:
+    name: '&eSpawner&cGUI'
+    item:
+      egg:
+        name: '&e%type%'
+        meta:
+        - '&3Ändere den Mob, der von'
+        - '&3diesem Spawner erzeugt wird.'
+  message:
+    changeSpawner: '&7Du hast den Spawnertyp erfolgreich von &b%oldType% &7zu &b%newType%&7 geändert.'
 command:
   message:
     noPlayer: Nur Spieler können diesen Befehl ausführen.
@@ -57,6 +80,8 @@ command:
     playerOffline: '&7Der Spieler &b%player% &7ist nicht mehr online.'
     givePickaxe: '&7Du hast die &bSpawner Pickaxe&7 erhalten.'
     givePickaxeOther: '&7Der Spieler &b%target%&7 hat die &bSpawner Pickaxe&7 erhalten.'
+    killMobs: '&b%amount%&7 Mobs wurden in der Werlt &b%world%&7 entfernt.'
+    noWorld: '&7Die Welt &b%world%&7 ist keine geladene Welt. Sie wird vom Server nicht erkannt. Achte gegebenenfalls auf die Schreibweise.'
 crafting:
   message:
     noPermission: '&7Du hast nicht genügend Rechte, um &b%item%&7 herstellen zu können.'
