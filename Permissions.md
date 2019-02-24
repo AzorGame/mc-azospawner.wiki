@@ -21,8 +21,8 @@ So for example give a player the permission `azospawner.interact.spawner` (so he
 * ...
 
 
-## Administration
-* Teammembers (v1.0.2)  
+## Administration (v1.0.2)
+* Teammembers  
 `azospawner.team.member`
-* Administrators (v1.0.2)  
+* Administrators  
 `azospawner.team.admin`
