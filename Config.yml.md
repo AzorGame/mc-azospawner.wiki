@@ -31,6 +31,18 @@ The **general path to this settings is** `spawner.gui.*`. You can change the GUI
         - '&3Change the spawning mob'
         - '&3of this spawner.'
 ```  
+**Example SpawnerGUI Settings**  
+```yaml
+spawner:
+  gui:
+    name: '&eSpawner&cGUI'
+    item:
+      egg:
+        name: '&e%type%'
+        meta:
+        - '&3Change the spawning mob'
+        - '&3of this spawner.'
+```
 
 ## Messages - Spawnerinteraction  
 * **Path:** `spawner.message.changeSpawner`  
