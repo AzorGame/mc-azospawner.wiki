@@ -9,7 +9,7 @@ Here you can find usefull information about using this plugin on your own minecr
 * You can directly get the special item by using the **/givepickaxe** command.
 * You can fully customize the (Spawner Pickaxe).
 * Only players with the permission can craft this Spawner Pickaxe.
-Visit [the ressource Thread](https://www.spigotmc.org/resources/azospawner-manage-your-spawners.65072/) on SpigotMC.org for extra information about AzoSpawner.
+Visit the [ressource Thread](https://www.spigotmc.org/resources/azospawner-manage-your-spawners.65072/) on SpigotMC.org for extra information about AzoSpawner.
 
 ## Upcoming features
 * Many administrative functions (like controlling the poperty of spawners)
