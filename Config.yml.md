@@ -44,7 +44,7 @@ spawner:
         - '&3of this spawner.'
 ```
 # Messages
-## Messages - Spawnerinteraction  
+## Messages - Spawnerinteraction (v1.0.3)  
 * **Path:** `spawner.message.changeSpawner`  
 **Description:** Shown to a player, after he changed the type of a spawner.  
 **Default:** `&7You successfully changed the spawnertype from &b%oldType% &7to &b%newType%&7.`  
