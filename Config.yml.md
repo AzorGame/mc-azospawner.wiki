@@ -12,7 +12,7 @@ Just one important tipp: The end of your prefix should look like this: ` &r`. Th
 ## Spawner
 You can change the item of the Spawner. Currently you can only change the color of the spawner type. You can change the color at the path `spawner.color`. The default value is `&3`.   
 
-### Spawner GUI
+### Spawner GUI (v1.0.3)
 The **general path to this settings is** `spawner.gui.*`. You can change the GUI, which appears after right-clicking a spawner. All following settings can be found at this path.  
 * **Title of the GUI**  
 **Path:** `name`  
