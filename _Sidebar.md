@@ -1,4 +1,4 @@
-**On this page**
+**The config.yml**
 * [Color Codes](https://github.com/Azorimor/mc-azospawner/wiki/Config.yml#color-codes)
 * [Prefix](https://github.com/Azorimor/mc-azospawner/wiki/Config.yml#prefix)
 * [Spawner](https://github.com/Azorimor/mc-azospawner/wiki/Config.yml#spawner)
