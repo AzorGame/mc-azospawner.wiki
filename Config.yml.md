@@ -43,7 +43,7 @@ spawner:
         - '&3Change the spawning mob'
         - '&3of this spawner.'
 ```
-
+# Messages
 ## Messages - Spawnerinteraction  
 * **Path:** `spawner.message.changeSpawner`  
 **Description:** Shown to a player, after he changed the type of a spawner.  
